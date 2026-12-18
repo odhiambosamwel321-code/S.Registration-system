@@ -1,0 +1,19 @@
+.photo-frame{
+    border-radius: 40px;
+    border-top-color: blue;
+    border-top-left-radius:100px;
+    padding-inline: inherit;
+}
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.title{
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration-color: red;
+}

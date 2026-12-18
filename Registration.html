@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title class="title">Student Registration Form</title>
+</head>
+<body>
+   <header>
+      <img class="photo-frame" src="photo.png" alt="loading error" width="100" height="100">
+      <h1 class="marque">Student Registration System</h1>
+
+      <nav>
+          <a href="Registration.html">Registration Form</a> <hr>Switch To<hr>
+          <a href="Student.html">Registered Students</a>
+      </nav>
+    </header>
+
+  <h2>Student Registration Form</h2>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend><strong>Personal Information</strong></legend>
+
+      <p>
+        <label for="fullName">Full name:</label><br>
+        <input type="text" id="fullName" name="fullName" required>
+      </p>
+
+      <p>
+        <label for="email">Email address:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="phone">Phone number:</label><br>
+        <input type="tel" id="phone" name="phone" required>
+      </p>
+
+      <p>
+        <label for="dob">Date of birth:</label><br>
+        <input type="date" id="dob" name="dateOfBirth" required>
+      </p>
+    </fieldset><hr><wbr>
+
+    <fieldset>
+      <legend><strong>Gender</strong></legend>
+
+      <label>
+        <input type="radio" name="gender" value="Male" required>
+        Male
+      </label>
+
+      <label>
+        <input type="radio" name="gender" value="Female">
+        Female
+      </label>
+    </fieldset><hr><wbr>
+
+    <fieldset>
+      <legend><strong>Course Details</strong></legend>
+
+      <p>
+        <label for="course">Select a course:</label><br>
+        <select id="course" name="course" required>
+          <option value="">-- Please choose a course --</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Python">Python</option>
+        </select>
+      </p><wbr>
+
+      <p>
+        <label for="learningMode">Learning mode:</label><br>
+        <select id="learningMode" name="learningMode" required>
+          <option value="">-- Please choose a mode --</option>
+          <option value="Online">Online</option>
+          <option value="Physical">Physical</option>
+        </select>
+      </p>
+    </fieldset><hr><wbr>
+
+    <fieldset>
+      <legend><strong>Skills Already Acquired</strong></legend>
+
+      <label>
+        <input type="checkbox" name="skills" value="HTML">
+        HTML
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="skills" value="CSS">
+        CSS
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="skills" value="JavaScript">
+        JavaScript
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="skills" value="Python">
+        Python
+      </label>
+    </fieldset><hr><wbr>
+
+    <fieldset>
+      <legend><strong>Student Address and Password</strong></legend>
+
+      <p>
+        <label for="address">Student's address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="40" required></textarea>
+      </p>
+
+      <p>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required>
+      </p>
+    </fieldset><hr><wbr>
+
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </p>
+
+  </form>
+  <br>
+
+  <fieldset>
+    <legend><strong>New Application</strong></legend>
+    <p>
+    
+    <a href="Registration.html">Apply for training</a>
+  </p>
+  </fieldset>
+
+   <footer>
+     <p>&copy; 2026 Student Registration System <strong>&capand;ngilsTech company</strong></p>
+   </footer>
+  
+
+  <br>
+
+</body>
+</html>
